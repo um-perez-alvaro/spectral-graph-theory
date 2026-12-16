@@ -2,4 +2,8 @@
 title: "About"
 ---
 
-About this site
+I am Javier Pérez. My research interests include matrix analysis, numerical linear algebra, and spectral graph theory.
+
+This website is an evolving collection of mathematical notes, research results, papers and questions. It is organized by mathematical topic rather than by publication date.
+
+The notes are intended to explain the context and main ideas behind the research. Formal statements and complete proofs will be linked to the corresponding papers as they become available. Work in progress will be identified separately.

@@ -1,34 +1,66 @@
-
 ---
 title: "Spectral Graph Theory"
+subtitle: "Research notes, results, and open problems"
+author: "Javier Pérez"
+toc: false
 ---
 
-Welcome to my research website. This website contains
-research results, mathematical notes, papers, and open
-problems in spectral graph theory.
+This website brings together my research in spectral graph theory. The emphasis is on mathematical problems, the ideas behind their solutions, and connections between results. The research notes are intended to complement the papers.
 
-## Laplacian inequalities for graph powers
+## Research topics
 
-Let $G$ be a graph on $n$ vertices and let $L_G$
-denote its Laplacian matrix.
+:::: {.topic-grid}
 
-::: {#thm-graph-square}
+::: {.topic-card}
+### [Laplacian spread](research/laplacian-spread/index.qmd)
 
-For every graph $G$ on $n$ vertices,
+The spread of Laplacian eigenvalues and an incidence-matrix approach to its upper bound.
 
 $$
-L_{G^2}\preceq nL_G.
+\lambda_n(G)-\lambda_2(G)\leq n-1.
 $$
-
 :::
 
-## Algebraic connectivity of complementary graphs
+::: {.topic-card}
+### [Graph powers](research/graph-powers/index.qmd)
 
-We study the quantity
+Laplacian inequalities, optimal constants, equality cases and extensions to higher graph powers.
 
 $$
-\beta(G)=\max\{\lambda_2(G),\lambda_2(\overline{G})\}.
+L_{G^\ell}\preceq c_{n,\ell}L_G.
 $$
+:::
 
-Our objective is to determine its minimum over all
-graphs of fixed order.
+<!--
+
+::: {.topic-card}
+### [Complementary graphs](research/complementary-graphs/index.qmd)
+
+
+The algebraic connectivities of a graph and its complement, including fixed-order extremal problems.
+
+$$
+\max\{\lambda_2(G),\lambda_2(\overline G)\}.
+$$
+:::
+
+::: {.topic-card}
+### [Graph augmentation](research/graph-augmentation/index.qmd)
+
+How the addition of edges can improve algebraic connectivity, with cycles as a starting point.
+
+$$
+\max_{|F|=p}\lambda_2(G+F).
+$$
+:::
+
+-->
+
+::::
+
+
+
+## Publications
+
+- [Papers and manuscripts](publications.qmd)
+

@@ -1,0 +1,69 @@
+---
+title: "Papers and manuscripts"
+---
+
+::: {.research-paper}
+
+**An incidence matrix proof of the Laplacian spread theorem**
+
+Javier Pérez
+
+A short linear algebraic proof of the Laplacian spread
+theorem based on graph squares, signed paths, and
+triangle incidence matrices.
+
+[PDF](<papers/An incidence matrix proof of the Laplacian spread theorem.pdf>) ·
+[Research notes](research/laplacian-spread/index.qmd)
+
+:::
+
+::: {.research-paper}
+
+**Extremal graphs in the Laplacian inequality for graph squares**
+
+Javier Pérez
+
+A complete characterization of the graphs that attain
+equality in $L_{G^2}\preceq nL_G$ and their associated
+equality vectors.
+
+[PDF](<papers/Extremal graphs in the Laplacian inequality for graph squares.pdf>) ·
+[Research notes](research/graph-powers/equality.qmd)
+
+:::
+
+<!--
+
+::: {.research-paper}
+
+**Laplacian inequalities for higher graph powers**
+
+[Research notes](research/graph-powers/higher-powers.qmd)
+
+:::
+
+::: {.research-paper}
+
+**Algebraic connectivity of complementary graphs at fixed order**
+
+[Research notes](research/complementary-graphs/fixed-order.qmd)
+
+:::
+
+::: {.research-paper}
+
+**Algebraic connectivity of complementary graphs**
+
+[Research notes](research/complementary-graphs/index.qmd)
+
+:::
+
+::: {.research-paper}
+
+**Asymptotically optimal placement of edges in cycle graphs**
+
+[Research notes](research/graph-augmentation/cycle-graphs.qmd)
+
+:::
+
+-->

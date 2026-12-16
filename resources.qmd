@@ -1,0 +1,11 @@
+---
+title: "Computational resources"
+---
+
+This page will collect numerical experiments, graph generators, scripts and data associated with the research notes.
+
+- Graph-power inequalities and equality cases
+- Complementary graphs and fixed-order extremal problems
+- Optimal placement of edges in cycles
+
+Code and data can be linked here once they are available. The source files are stored separately from the mathematical notes.

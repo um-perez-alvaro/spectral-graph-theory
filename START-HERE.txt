@@ -1,0 +1,131 @@
+SPECTRAL GRAPH THEORY — QUARTO STARTER PROJECT
+==============================================
+
+1. BACK UP AND INSTALL LOCALLY
+
+Close your running Quarto preview. Make a backup copy of your existing
+spectral-graph-theory project folder, including its papers and figures.
+
+Extract the ZIP into a temporary folder. Copy the contents of that folder
+(not the outer folder) into your existing spectral-graph-theory directory.
+Allow replacement of the initial _quarto.yml, index.qmd, about.qmd and
+styles.css only after checking that you have a backup.
+
+Merge, rather than replace, existing folders. The starter contains empty
+papers/, figures/, and code/ directories, not actual PDFs or scripts.
+Do not delete your existing contents. The archive does not contain .github/,
+a Git repository, or generated HTML; your publishing workflow is unchanged.
+
+2. PREVIEW
+
+In File Explorer, open your project folder, type powershell in the address
+bar and press Enter. Run:
+
+    quarto preview
+
+For a complete render without a running server:
+
+    quarto render
+
+Quarto produces _site/index.html and other rendered files in _site/.
+Open the site through the preview URL. No R, Python or additional TeX
+installation should be necessary for these text and math pages.
+
+3. EDIT IN TEXMAKER
+
+Use File > Open (select All files if necessary), open a .qmd file, and
+save using Ctrl+S. Use UTF-8 to preserve accented names. Do not use the
+LaTeX compiler in Texmaker. Quarto will render the page.
+
+_quarto.yml controls the whole website; styles.css controls its appearance.
+index.qmd is the homepage. Each research topic has its own index.qmd and
+additional pages in research/. Keep the front matter between --- lines.
+
+4. WRITE MATH
+
+Inline: $\lambda_2(G)$
+
+Display:
+
+    $$
+    L_{G^2}\preceq nL_G.
+    $$ {#eq-square}
+
+Theorem:
+
+    ::: {#thm-square}
+    ## Graph-square inequality
+
+    Let $G$ be a graph of order $n$. Then
+    $L_{G^2}\preceq nL_G$.
+    :::
+
+    By @thm-square, ...
+
+Proof:
+
+    ::: {.proof}
+    Write your proof here.
+    :::
+
+Use distinct IDs within a page. Numbered theorem and equation references
+are page-local on a website; use a normal link to another page (optionally
+with #thm-... after its filename) for references across pages.
+
+BibTeX: Add entries to references.bib and cite them using [@fiedler1973].
+Quarto uses the project bibliography and prints the references used on
+each page. This starter already includes two verified literature entries.
+
+5. ADD A PAPER
+
+Copy the actual PDF into papers/ (keep its existing filename if desired).
+Add its exact filename, title, coauthors, year and publication status to
+publications.qmd. On a root-level page, a link looks like:
+
+    [PDF](papers/my-paper.pdf)
+
+On research/graph-powers/equality.qmd, the relative path is:
+
+    [PDF](../../papers/my-paper.pdf)
+
+The example paper links in publications.qmd are hidden in HTML comments.
+Change their filenames and remove the comment markers only after you
+have added the corresponding PDFs. Existing papers are not overwritten.
+Upload only versions that you have permission to distribute publicly.
+
+6. ADD A RESEARCH PAGE OR TOPIC
+
+Create a .qmd file under the appropriate research subfolder. Add it to
+website > sidebar > contents in _quarto.yml. Use the same indentation
+as the other entries. Link it from the topic's index.qmd.
+For a new topic, create a new folder with its index.qmd, add a sidebar
+section, and optionally add a card on the homepage.
+
+7. UPDATE GITHUB
+
+After the local preview looks correct, go to your existing repository.
+Use Add file > Upload files. Upload the updated source files from the
+project root and drag the research folder into the upload area so its
+nested paths are preserved. Upload the papers and other resource folders
+only if you have added or changed their contents. Check the displayed
+paths carefully. Commit to main.
+
+Keep your current .github/workflows/publish.yml. It should continue using
+quarto render and upload _site. Do not upload _site/, .quarto/, temporary
+files, or backup folders. The existing workflow will rebuild and deploy
+after the commit if GitHub Pages is configured for GitHub Actions.
+
+8. BEFORE PUBLICATION
+
+Review the mathematical content, authorship, paper titles, citation
+details, and research statuses. The initial notes are a framework;
+incomplete pages are clearly marked. The papers page uses working titles,
+not completed bibliographic records. No PDF manuscripts are included.
+The open problems page does not assert that any specific unverified
+question remains open.
+
+Documentation:
+https://quarto.org/docs/websites/
+https://quarto.org/docs/authoring/cross-references.html
+https://quarto.org/docs/authoring/citations.html
+https://quarto.org/docs/publishing/github-pages.html

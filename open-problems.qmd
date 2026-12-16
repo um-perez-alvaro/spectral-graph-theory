@@ -1,0 +1,25 @@
+---
+title: "Open problems"
+---
+
+This section is intended as a record of precise research questions and their connections with known results. Questions will be added after their statements and current status are checked.
+
+## Research directions
+
+- **Graph powers.** Sharp constants, equality cases, and further spectral consequences. [Context](research/graph-powers/index.qmd)
+- **Complementary graphs.** The structure of attainable values and the relation between spectral and combinatorial extremality. [Context](research/complementary-graphs/index.qmd)
+- **Graph augmentation.** Optimal edge placement beyond cycle graphs. [Context](research/graph-augmentation/index.qmd)
+
+These are broad research directions rather than assertions that particular mathematical questions remain unresolved.
+
+<!-- For each verified open question, use a permanent heading such as
+## GP-001 — Short descriptive title {#gp-001}
+
+**Status:** Open / Partial results / Resolved
+
+### Statement
+### Motivation
+### Known results
+### References
+
+Keep resolved questions and link to their solutions. -->
