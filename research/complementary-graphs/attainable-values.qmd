@@ -1,0 +1,17 @@
+---
+title: "Attainable values"
+---
+
+## Beyond the minimum
+
+For fixed order $n$, define the finite set
+
+$$
+\mathcal B_n=\{\beta(G): |V(G)|=n\}.
+$$
+
+Understanding more of this set may reveal how graph structure changes as the value of $\beta(G)$ increases from its minimum.
+
+::: {.note-status}
+Space for future investigations and computational examples. No claim about the current state of this problem is made here.
+:::

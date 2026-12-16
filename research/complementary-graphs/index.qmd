@@ -1,0 +1,35 @@
+---
+title: "Algebraic connectivity of complementary graphs"
+---
+
+## The setting
+
+The algebraic connectivity of a graph $G$ is the second-smallest eigenvalue of its Laplacian [@fiedler1973]. Denote it by $\alpha(G)=\lambda_2(G)$.
+
+For a graph on $n$ vertices and its complement $\overline G$, we have
+
+$$
+L_G+L_{\overline G}=nI-J.
+$$
+
+This identity connects the small eigenvalues of one graph to the large eigenvalues of the other.
+
+## Two extremal problems
+
+The sum and maximum lead to different questions:
+
+$$
+\alpha(G)+\alpha(\overline G),\qquad
+\max\{\alpha(G),\alpha(\overline G)\}.
+$$
+
+Einollahzadeh and Karkhaneei proved the lower bound $\alpha(G)+\alpha(\overline G)\geq1$ and obtained a lower bound for the maximum approaching $1$ as $n$ increases [@einollahzadeh2021].
+
+## Research notes
+
+- [The fixed-order problem](fixed-order.qmd)
+- [Extremal graphs](extremal-graphs.qmd)
+- [Structural properties](structural-properties.qmd)
+- [Attainable values](attainable-values.qmd)
+
+For the sum problem, see also [Laplacian spread](../laplacian-spread/index.qmd).

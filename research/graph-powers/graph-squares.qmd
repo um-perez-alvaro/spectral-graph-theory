@@ -1,0 +1,63 @@
+---
+title: "Graph squares"
+---
+
+
+::: {#def-graph-square}
+## Graph square
+
+The square $G^2$ of a simple graph $G$ has the same vertex set as $G$. Its edges join pairs of distinct vertices whose distance in $G$ is at most two.
+:::
+
+
+The following inequality was established by @afshari2023
+in his study of the algebraic connectivity of graph squares.
+
+::: {#thm-square-inequality}
+
+Let $G$ be a simple graph on $n$ vertices. Then
+
+$$
+L_{G^2}\preceq nL_G.
+$$ {#eq-square-inequality}
+
+:::
+
+Here, $\preceq$ denotes the Loewner order: $nL_G-L_{G^2}$
+is positive semidefinite, or equivalently,
+
+$$
+x^\top L_{G^2}x\leq n x^\top L_Gx
+$$
+
+for every $x\in\mathbb{R}^n$.
+
+The inequality is sharp. Let $G$ be a star on $n\geq 3$
+vertices and let $x$ be a nonzero vector orthogonal to
+$\mathbf{1}$ with zero entry at the center. Then
+$L_Gx=x$ and $L_{G^2}x=nx$, so
+
+$$
+x^\top L_{G^2}x=n x^\top L_Gx.
+$$
+
+## Research
+
+This raises a natural question: which other graphs
+attain equality for some nonconstant vector $x$?
+In our work, we give a complete characterization
+of these graphs and their equality vectors.
+
+::: {.research-paper}
+
+**Extremal graphs in the Laplacian inequality for graph squares**
+
+
+[PDF](../../papers/Extremal graphs in the Laplacian inequality for graph squares.pdf)
+
+:::
+
+
+
+<!-- Add the full mathematical background, historical attribution,
+     and links to the corresponding manuscripts before publication. -->

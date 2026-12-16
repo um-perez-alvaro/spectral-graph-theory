@@ -1,0 +1,17 @@
+---
+title: "Optimal edge placement in cycle graphs"
+---
+
+We consider a cycle $C_n$ and a set $F$ of $p$ new edges. Our objective is
+
+$$
+\max_{|F|=p}\lambda_2(C_n+F),
+$$
+
+where $F$ consists of distinct nonedges of $C_n$.
+
+The project studies asymptotically optimal placement for fixed $p$, finite-order constructions, and connections with metric graphs.
+
+::: {.note-status}
+Research note to be expanded with the exact statements and manuscript links.
+:::

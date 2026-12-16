@@ -1,0 +1,58 @@
+---
+title: "Laplacian spread"
+---
+
+## The problem
+
+For a simple graph $G$ of order $n\geq 2$, write its Laplacian eigenvalues as
+
+$$
+0=\lambda_1(G)\leq \lambda_2(G)\leq \cdots\leq \lambda_n(G).
+$$
+
+The Laplacian spread is $s_L(G)=\lambda_n(G)-\lambda_2(G)$. The spread conjecture, proved by Einollahzadeh and Karkhaneei [@einollahzadeh2021], states that
+
+$$
+s_L(G)\leq n-1.
+$$
+
+## Research
+
+
+The Laplacian spread inequality is a well-known result.
+ Here we present a linear algebraic proof based on graph squares, signed paths, and triangle incidence matrices.
+
+::: {.research-paper}
+
+**An incidence-matrix proof of the Laplacian spread inequality**
+
+[PDF](../../papers/An incidence matrix proof of the Laplacian spread theorem.pdf) ·
+
+
+:::
+
+## Connections 
+
+### Graph powers
+
+The proof of the Laplacian spread inequality leads naturally to the study of [Laplacian inequalities
+for graph powers](../graph-powers/index.qmd).
+
+
+### Complementary graphs
+
+The identity $L_G+L_{\overline G}=nI-J$ gives
+
+$$
+\lambda_2(G)+\lambda_2(\overline G)=n-s_L(G).
+$$
+
+Thus, the Laplacian spread inequality is equivalent to
+
+$$
+\lambda_2(G)+\lambda_2(\overline G)\geq 1.
+$$
+
+This connects the spread theorem with a broader class
+of extremal problems concerning the
+[algebraic connectivity of complementary graphs](../complementary-graphs/index.qmd).

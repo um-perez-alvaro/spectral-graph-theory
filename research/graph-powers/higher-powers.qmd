@@ -1,0 +1,30 @@
+---
+title: "Higher graph powers"
+---
+
+## Optimal constants
+
+For an integer $\ell\geq 2$, consider
+
+$$
+c_{n,\ell}=\sup_{G,x:\,x^\top L_Gx>0}
+\frac{x^\top L_{G^\ell}x}{x^\top L_Gx},
+$$
+
+where the supremum is over simple graphs on $n$ vertices and vectors $x$ with positive denominator.
+
+We seek sharp estimates and exact values for this constant, and a description of the extremal graphs.
+
+## Spectral consequences
+
+A bound on $c_{n,\ell}$ gives
+
+$$
+\lambda_j(G^\ell)\leq c_{n,\ell}\lambda_j(G)
+$$
+
+for every $j$. We are interested in when these bounds yield further spectral inequalities.
+
+::: {.note-status}
+Research note to be expanded with results for general powers, asymptotics and applications.
+:::

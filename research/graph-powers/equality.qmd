@@ -1,0 +1,25 @@
+---
+title: "Equality and extremal graphs"
+---
+
+## The equality problem
+
+For connected $G$, when is there a vector $x$ not proportional to $\mathbf 1$ such that
+
+$$
+x^\top L_{G^2}x=n x^\top L_Gx?
+$$
+
+Equivalently, we ask when the positive semidefinite matrix $nL_G-L_{G^2}$ has a kernel larger than the space of constant vectors.
+
+## Research directions
+
+The characterization of the equality graphs, the structure of their equality vectors, and the special case of trees belong here.
+
+::: {.note-status}
+Research note to be expanded from the manuscript on extremal graphs in the Laplacian inequality for graph squares.
+:::
+
+<!-- Insert the precise characterization, graph drawings, and a paper link. -->
+
+[Graph squares](graph-squares.qmd) · [Papers](../../publications.qmd)

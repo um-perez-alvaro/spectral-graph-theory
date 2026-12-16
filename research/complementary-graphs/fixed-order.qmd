@@ -1,0 +1,35 @@
+---
+title: "The fixed-order problem"
+---
+
+## The problem
+
+Let
+
+$$
+\beta(G)=\max\{\lambda_2(G),\lambda_2(\overline G)\}.
+$$
+
+For each order $n\geq4$, we consider the extremal quantity
+
+$$
+b_n=\min_{|V(G)|=n}\beta(G).
+$$
+
+Our research investigates its exact value and the graphs that attain it.
+
+## Complementary Laplacian eigenvalues
+
+On $\mathbf 1^\perp$, $L_{\overline G}=nI-L_G$. In particular,
+
+$$
+\beta(G)=\max\{\lambda_2(G),n-\lambda_n(G)\}.
+$$
+
+This formulation makes the problem a question about the two ends of the nontrivial Laplacian spectrum.
+
+::: {.note-status}
+Research note to be expanded with the precise fixed-order theorem, historical context, and proof from the current manuscript.
+:::
+
+[Extremal graphs](extremal-graphs.qmd) · [Papers](../../publications.qmd)

@@ -1,0 +1,13 @@
+---
+title: "Structural properties"
+---
+
+The behavior of $\beta(G)$ for graphs with small algebraic connectivity in both $G$ and $\overline G$ suggests a connection with diameter, dominating edges and distance-three pairs.
+
+A useful auxiliary graph is the distance-three graph $D_3(G)$: it has vertex set $V(G)$ and an edge between vertices at distance exactly three in $G$.
+
+::: {.note-status}
+Research note to be expanded with the structural results, distance-three graphs, and the associated linear algebra.
+:::
+
+[The fixed-order problem](fixed-order.qmd) · [Extremal graphs](extremal-graphs.qmd)

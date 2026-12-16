@@ -1,0 +1,19 @@
+---
+title: "Graph cubes"
+---
+
+## The problem
+
+We study the optimal factor in the inequality
+
+$$
+L_{G^3}\preceq c_{n,3}L_G
+$$
+
+over simple graphs on $n$ vertices. Which graphs make the bound sharp, and how does the constant depend on $n$?
+
+::: {.note-status}
+Research note to be expanded with precise results and proofs.
+:::
+
+[Higher powers](higher-powers.qmd)

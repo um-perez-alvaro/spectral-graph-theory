@@ -1,0 +1,13 @@
+---
+title: "Extremal graphs"
+---
+
+The fixed-order minimization problem asks not only for the optimal value of $\beta(G)$ but also for a characterization of every minimizing graph.
+
+This page will describe the generalized bull and balanced thick-stemmed dandelion families, their Laplacian invariant subspaces, and their relation to the complement operation.
+
+::: {.note-status}
+Research note to be expanded with exact definitions, theorem statements, examples and figures from the current manuscript.
+:::
+
+[The fixed-order problem](fixed-order.qmd)

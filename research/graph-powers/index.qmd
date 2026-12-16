@@ -1,0 +1,25 @@
+---
+title: "Laplacian inequalities for graph powers"
+---
+
+## The problem
+
+The $\ell$-th power $G^\ell$ of a graph has the same vertices as $G$, with an edge between distinct vertices whenever their distance in $G$ is at most $\ell$.
+
+We study inequalities of the form
+
+$$
+L_{G^\ell}\preceq c_{n,\ell}L_G,
+$$
+
+where $\preceq$ denotes the Loewner order on symmetric matrices. The goal is to understand the best constants, the graphs that attain them, and the consequences for Laplacian eigenvalues.
+
+## Research notes
+
+- [Graph squares](graph-squares.qmd) 
+- [Graph cubes](graph-cubes.qmd)
+- [Higher powers](higher-powers.qmd) 
+
+## Why this matters
+
+An inequality between two Laplacian matrices gives a comparison of their quadratic forms and, by the min–max principle, of their eigenvalues. The case $\ell=2$ gives a route to the [Laplacian spread theorem](../laplacian-spread/index.qmd).

@@ -1,0 +1,11 @@
+---
+title: "Graph augmentation"
+---
+
+Adding edges to a graph increases its Laplacian in the Loewner order. The problem is to decide which edges are most effective when only a prescribed number can be added.
+
+- [Optimal edge placement in cycles](cycle-graphs.qmd)
+
+::: {.note-status}
+This section is reserved for the graph augmentation research program.
+:::
