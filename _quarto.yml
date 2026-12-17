@@ -11,7 +11,7 @@ project:
 
 website:
   title: "Spectral Graph Theory"
-  description: "Research notes, results, and open problems by Javier Pérez."
+  description: "Research notes, results, and open problems by Javier Pérez Alvaro."
   navbar:
     background: "#243747"
     foreground: "#ffffff"
