@@ -31,6 +31,20 @@ L_{G^\ell}\preceq c_{n,\ell}L_G.
 $$
 :::
 
+::: {.topic-card}
+### [Algebraic connectivity](research/algebraic-connectivity/index.qmd)
+
+Extremal problems concerning the algebraic connectivity
+of graphs and its relation to graph structure, diameter,
+and complements.
+
+$$
+\lambda_2(G)=
+\min_{x\perp\mathbf{1},\,x\neq 0}
+\frac{x^\top L_Gx}{x^\top x}.
+$$
+:::
+
 <!--
 
 ::: {.topic-card}

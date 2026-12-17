@@ -37,9 +37,11 @@ website:
         contents:
           - research/graph-powers/index.qmd
           - research/graph-powers/graph-squares.qmd
-          - research/graph-powers/equality.qmd
-          - research/graph-powers/graph-cubes.qmd
           - research/graph-powers/higher-powers.qmd
+      - section: "Algebraic connectivity"
+        contents:
+          - research/algebraic-connectivity/index.qmd
+          - research/algebraic-connectivity/prescribed-diameter.qmd
 #      - section: "Complementary graphs"
 #        contents:
 #          - research/complementary-graphs/index.qmd

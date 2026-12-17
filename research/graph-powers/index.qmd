@@ -17,7 +17,6 @@ where $\preceq$ denotes the Loewner order on symmetric matrices. The goal is to 
 ## Research notes
 
 - [Graph squares](graph-squares.qmd) 
-- [Graph cubes](graph-cubes.qmd)
 - [Higher powers](higher-powers.qmd) 
 
 ## Why this matters

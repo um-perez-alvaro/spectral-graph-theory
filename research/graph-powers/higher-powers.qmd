@@ -2,29 +2,74 @@
 title: "Higher graph powers"
 ---
 
-## Optimal constants
+::: {#def-graph-power}
+## Graph power
 
-For an integer $\ell\geq 2$, consider
+The $\ell$th power $G^\ell$ of a simple graph $G$ has
+the same vertex set as $G$. Its edges join pairs of
+distinct vertices whose distance in $G$ is at most $\ell$.
+:::
 
-$$
-c_{n,\ell}=\sup_{G,x:\,x^\top L_Gx>0}
-\frac{x^\top L_{G^\ell}x}{x^\top L_Gx},
-$$
+The inequality $L_{G^2}\preceq nL_G$ raises a natural
+question: how does this inequality extend to higher
+graph powers?
 
-where the supremum is over simple graphs on $n$ vertices and vectors $x$ with positive denominator.
-
-We seek sharp estimates and exact values for this constant, and a description of the extremal graphs.
-
-## Spectral consequences
-
-A bound on $c_{n,\ell}$ gives
+@afshari-afshari2026 established the inequality
 
 $$
-\lambda_j(G^\ell)\leq c_{n,\ell}\lambda_j(G)
+L_{G^\ell}\preceq
+\left(n+\frac{(\ell-2)n^2}{4}\right)L_G,
+\qquad \ell\geq 2.
 $$
 
-for every $j$. We are interested in when these bounds yield further spectral inequalities.
+## Research
 
-::: {.note-status}
-Research note to be expanded with results for general powers, asymptotics and applications.
+What is the optimal constant $c_{n,\ell}$ in the inequality
+
+$$
+L_{G^\ell}\preceq c_{n,\ell}L_G,
+$$
+
+and which graphs attain equality?
+
+In our work, we answer both questions. The optimal
+constant is determined by the algebraic connectivity
+of a particular family of trees, the balanced double brooms.
+
+::: {#def-balanced-double-broom}
+## Balanced double broom
+
+Start with a path on $\ell-1$ vertices and attach
+$p$ and $q$ leaves to its two endpoints, where
+
+$$
+p+q=n-\ell+1,\qquad |p-q|\leq 1.
+$$
+
+The resulting tree, denoted by $B_{n,\ell}$, is called
+the balanced double broom of order $n$ and diameter $\ell$.
+:::
+
+::: {#thm-sharp-graph-powers}
+
+Let $G$ be a simple graph on $n$ vertices and let
+$3\leq\ell\leq n-1$. Then
+
+$$
+L_{G^\ell}\preceq
+\frac{n}{\lambda_2(B_{n,\ell})}L_G.
+$$
+
+The constant is optimal.
+:::
+
+Moreover, we characterize all graphs and vectors
+that attain equality with positive Laplacian energy.
+
+::: {.research-paper}
+
+**The sharp Laplacian comparison for graph powers**
+
+[PDF](../../papers/sharp_laplacian_graph_powers.pdf)
+
 :::

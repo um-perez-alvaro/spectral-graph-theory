@@ -32,6 +32,35 @@ equality vectors.
 
 :::
 
+::: {.research-paper}
+
+**The sharp Laplacian comparison for graph powers**
+
+Javier Pérez
+
+We determine the optimal constant in the inequality
+$L_{G^\ell}\preceq c_{n,\ell}L_G$ for graphs of fixed order
+and characterize all graphs and vectors that attain equality.
+
+[PDF](papers/sharp_laplacian_graph_powers.pdf)
+
+:::
+
+::: {.research-paper}
+
+**Algebraic connectivity of graphs with prescribed diameter**
+
+Javier Pérez
+
+We determine the minimum algebraic connectivity among
+connected graphs of prescribed order and diameter,
+and characterize all extremal graphs.
+
+[PDF](papers/algebraic_connectivity_prescribed_diameter.pdf)
+
+:::
+
+
 <!--
 
 ::: {.research-paper}

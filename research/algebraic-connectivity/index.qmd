@@ -1,0 +1,24 @@
+---
+title: "Algebraic connectivity"
+---
+
+The algebraic connectivity of a graph $G$, introduced
+by @fiedler1973, is the second smallest eigenvalue
+of its Laplacian matrix.
+
+It measures the connectivity of a graph and admits
+the variational characterization
+
+$$
+\lambda_2(G)=
+\min_{\substack{x\perp\mathbf{1}\\x\neq 0}}
+\frac{x^\top L_Gx}{x^\top x}.
+$$
+
+We study extremal problems concerning algebraic
+connectivity and its relation to the structure
+of a graph.
+
+## Research topics
+
+- [Graphs with prescribed diameter](prescribed-diameter.qmd)

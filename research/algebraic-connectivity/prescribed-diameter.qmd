@@ -1,0 +1,72 @@
+---
+title: "Algebraic connectivity and diameter"
+---
+
+## The problem
+
+How small can the algebraic connectivity of a connected
+graph be if we know its order and diameter?
+
+For trees, @fallat-kirkland1998 showed that the unique
+minimizer is the balanced double broom.
+
+::: {#def-double-broom}
+## Balanced double broom
+
+Start with a path on $d-1$ vertices and attach
+$p$ and $q$ leaves to its two endpoints, where
+$p,q\geq 1$ and
+
+$$
+p+q=n-d+1,\qquad |p-q|\leq 1.
+$$
+
+The resulting tree, denoted by $B_{n,d}$, is the
+balanced double broom of order $n$ and diameter $d$.
+:::
+
+Kennedy suggested that the same lower bound should
+hold for all connected graphs, not just trees.
+
+## Research
+
+In our work, we establish this lower bound and
+characterize all graphs that attain it.
+
+::: {#thm-prescribed-diameter}
+
+Let $3\leq d\leq n-1$. If $G$ is a connected graph
+on $n$ vertices of diameter at most $d$, then
+
+$$
+\lambda_2(G)\geq\lambda_2(B_{n,d}).
+$$
+
+Equality holds if and only if $G$ is obtained from
+$B_{n,d}$ by adding arbitrary edges within each
+of its two sets of leaves.
+
+:::
+
+All extremal graphs have the same one-dimensional
+Fiedler eigenspace as the underlying balanced double broom.
+
+::: {.research-paper}
+
+**Algebraic connectivity of graphs with prescribed diameter**
+
+[PDF](../../papers/algebraic_connectivity_prescribed_diameter.pdf)
+
+:::
+
+## Connections and further directions
+
+The balanced double broom also determines the optimal
+constant in the Laplacian comparison
+
+$$
+L_{G^\ell}\preceq
+\frac{n}{\lambda_2(B_{n,\ell})}L_G.
+$$
+
+See [higher graph powers](../graph-powers/higher-powers.qmd).
