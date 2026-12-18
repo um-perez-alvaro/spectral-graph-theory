@@ -1,5 +1,28 @@
 ---
 title: "Higher graph powers"
+author: "Javier Pérez"
+date: 2026-12-17
+
+description: "Sharp Laplacian inequalities for graph powers and their extremal graphs."
+
+google-scholar: true
+
+citation:
+  title: "The sharp Laplacian comparison for graph powers"
+  type: manuscript
+  pdf-url: "https://um-perez-alvaro.github.io/spectral-graph-theory/research/graph-powers/sharp_laplacian_graph_powers.pdf"
+  doi: "10.5281/zenodo.25334142"
+
+keywords:
+  - Graph powers
+  - Graph Laplacian
+  - Algebraic connectivity
+  - Loewner order
+  - Spectral inequalities
+  - Double broom graphs
+  - Extremal graph theory
+
+appendix-cite-as: false
 ---
 
 ::: {#def-graph-power}
