@@ -1,5 +1,28 @@
 ---
 title: "Laplacian spread"
+author: "Javier Pérez"
+date: 2026-12-11
+
+description: "An incidence-matrix proof of the Laplacian spread theorem using a sharp comparison between the Laplacians of a graph and its square."
+
+google-scholar: true
+
+citation:
+  title: "An incidence matrix proof of the Laplacian spread theorem"
+  type: manuscript
+  doi: "10.5281/zenodo.25103173"
+  pdf-url: "https://um-perez-alvaro.github.io/spectral-graph-theory/research/laplacian-spread/An%20incidence%20matrix%20proof%20of%20the%20Laplacian%20spread%20theorem.pdf"
+
+keywords:
+  - Laplacian spread
+  - Algebraic connectivity
+  - Complementary graphs
+  - Incidence matrices
+  - Graph squares
+  - Spectral graph theory
+  - Nordhaus-Gaddum inequalities
+
+appendix-cite-as: false
 ---
 
 ## The problem
