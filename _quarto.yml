@@ -1,5 +1,7 @@
 project:
   type: website
+  resources:
+    - "google*.html"
   output-dir: _site
   render:
     - "*.qmd"
