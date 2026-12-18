@@ -2,10 +2,11 @@
 title: "Spectral Graph Theory"
 subtitle: "Research notes, results, and open problems"
 author: "Javier Pérez"
+description: "Javier Pérez Álvaro's research in spectral graph theory at the University of Montana, including algebraic connectivity, graph Laplacians, graph powers, and extremal graph theory."
 toc: false
 ---
 
-This website brings together my research in spectral graph theory. The emphasis is on mathematical problems, the ideas behind their solutions, and connections between results. The research notes are intended to complement the papers.
+I am Javier Pérez Álvaro, a mathematician at the University of Montana. This website collects my research results, papers and open problems in spectral graph theory.
 
 ## Research topics
 
