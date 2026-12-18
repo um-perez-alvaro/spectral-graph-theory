@@ -15,6 +15,75 @@ website:
   title: "Spectral Graph Theory"
   site-url: "https://um-perez-alvaro.github.io/spectral-graph-theory/"
   description: "Research in spectral graph theory by Javier Pérez Álvaro, University of Montana. Algebraic connectivity, Laplacian eigenvalues, graph powers, Laplacian spread, extremal graphs, and spectral inequalities."
+
   navbar:
     background: "#243747"
     foreground: "#ffffff"
+    left:
+      - href: index.qmd
+        text: Home
+    right:
+      - href: publications.qmd
+        text: Papers
+      - href: about.qmd
+        text: About
+
+  sidebar:
+    style: docked
+    background: "#f5f6f7"
+    collapse-level: 1
+    contents:
+      - href: index.qmd
+        text: Overview
+
+      - section: "Laplacian spread"
+        contents:
+          - research/laplacian-spread/index.qmd
+
+      - section: "Graph powers"
+        contents:
+          - research/graph-powers/index.qmd
+          - research/graph-powers/graph-squares.qmd
+          - research/graph-powers/higher-powers.qmd
+
+      - section: "Algebraic connectivity"
+        contents:
+          - research/algebraic-connectivity/index.qmd
+          - research/algebraic-connectivity/prescribed-diameter.qmd
+
+#      - section: "Complementary graphs"
+#        contents:
+#          - research/complementary-graphs/index.qmd
+#          - research/complementary-graphs/fixed-order.qmd
+#          - research/complementary-graphs/extremal-graphs.qmd
+#          - research/complementary-graphs/structural-properties.qmd
+#          - research/complementary-graphs/attainable-values.qmd
+
+#      - section: "Graph augmentation"
+#        contents:
+#          - research/graph-augmentation/index.qmd
+#          - research/graph-augmentation/cycle-graphs.qmd
+
+      - href: publications.qmd
+      - href: about.qmd
+
+  search:
+    location: navbar
+    type: overlay
+
+  page-footer:
+    left: "Javier Pérez Álvaro."
+    right: "Research notes in spectral graph theory"
+
+bibliography: references.bib
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    toc-title: "On this page"
+    html-math-method: mathjax
+    link-external-newwindow: false
+    code-copy: true
