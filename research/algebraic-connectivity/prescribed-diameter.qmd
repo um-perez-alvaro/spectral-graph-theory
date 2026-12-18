@@ -1,5 +1,22 @@
 ---
-title: "Algebraic connectivity and diameter"
+title: "Algebraic connectivity of graphs with prescribed diameter"
+author: "Javier Pérez"
+date: 2026-12-17
+
+google-scholar: true
+
+citation:
+  type: manuscript
+  pdf-url: "https://um-perez-alvaro.github.io/spectral-graph-theory/research/algebraic-connectivity/algebraic_connectivity_prescribed_diameter.pdf"
+
+keywords:
+  - Algebraic connectivity
+  - Graph diameter
+  - Laplacian eigenvalues
+  - Double broom graphs
+  - Extremal graph theory
+
+appendix-cite-as: false
 ---
 
 ## The problem
