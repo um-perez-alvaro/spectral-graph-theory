@@ -9,6 +9,7 @@ project:
     - "figures/**"
     - "code/**"
     - "google*.html"
+    - "research/**/*.pdf"
 
 website:
   title: "Spectral Graph Theory"
