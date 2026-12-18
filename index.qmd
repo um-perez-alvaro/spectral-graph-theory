@@ -8,6 +8,10 @@ toc: false
 
 I am Javier Pérez Álvaro, a mathematician at the University of Montana. This website collects my research results, papers and open problems in spectral graph theory.
 
+[Javier Pérez Álvaro](https://www.umt.edu/people/perezalvaro)  
+Department of Mathematical Sciences  
+University of Montana
+
 ## Research topics
 
 :::: {.topic-grid}
