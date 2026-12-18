@@ -1,7 +1,5 @@
 project:
   type: website
-  resources:
-    - "google*.html"
   output-dir: _site
   render:
     - "*.qmd"
@@ -10,6 +8,7 @@ project:
     - "papers/**"
     - "figures/**"
     - "code/**"
+    - "google*.html"
 
 website:
   title: "Spectral Graph Theory"
